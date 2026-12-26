@@ -1,0 +1,29 @@
+# PyCharm project settings
+/.idea/
+
+# Local Python environments and settings
+/.venv/
+/venv/
+.env
+.env.local
+.env.*.local
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated reports (result/ contains the input templates)
+/output/
+
+# Temporary files created by Excel and Windows
+~$*.xlsx
+Thumbs.db
+Desktop.ini
+
+#others
+/thesis.pdf
+/bibliography/
